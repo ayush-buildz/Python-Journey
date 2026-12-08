@@ -11,6 +11,8 @@ print(x % y) # 3
 print(x ** y) # 50625
 print(x // y) # 3
 
+
+
 # Relational Operator
 
 x = 5
@@ -22,6 +24,8 @@ print(x > y)
 print(x < y)
 print(x >= y)
 print(x <= y)
+
+
 
 # Logical Operator
 
@@ -38,6 +42,8 @@ print(not(x > 3 and x < 10)) # 'not' - Reverse the Result
 x = 5
 print(1 < x < 10)
 print(1 < x and x < 10)
+
+
 
 # Bitwise Operator
 
@@ -70,6 +76,8 @@ print("XOR =", a ^ b)
 print("NOT =",~a)
 print("Left Shift =", a << 1)
 print("Right Shift =", a >> 1)
+
+
 
 # Other/Stray Operators
 
@@ -117,7 +125,11 @@ print(20 in numbers) # True
 print(50 not in numbers) # True
 
 
+
 # Operator Precedence
+# Operator precedence describes the order in which operations are performed.
+
+print(100 + 5 * 3) 
 
 # Precedence Order
 # The precedence order is described below, starting with the highest precedence at the top:
@@ -126,4 +138,156 @@ print(50 not in numbers) # True
 # ** - Exponentiation
 # (*  /  //  % ) - Multiplication, division, floor division, and modulus
 # ( + - ) - Addition , Subtraction
+
+print(10 + 5 * 2) # 20
+print((10 + 5) * 2) # 30
+
+
+
+# Mathematical Functions
+
+# Built-in Math Functions
+
+# (min() , max() ): The 'min()' and 'max()' functions can be used to find the lowest or highest value in an iterable.
+x = min(5, 10, 25) # min = 5
+y = max(5, 10, 25) # max = 25
+
+print(x) # 5
+print(y) # 25
+
+# abs() : The abs() function returns the absolute (positive) value of the specified number or operation.
+x = abs(-7.25)
+print(x) # 7.25
+
+x = 25
+y = 35
+absolute_diff = abs(x - y)
+print("Absolute Difference: ", absolute_diff) # Absolute Difference: 10
+
+# pow() : The pow(x, y) function returns the value of x to the power of y.
+x = pow(4, 3) 
+print(x) # 54
+
+
+# The Math Module
+import math
+
+# Square Root math.sqrt()
+import math
+result = math.sqrt(25)
+print(result) # 5
+
+# Power math.pow()
+import math
+result = math.pow(2, 3) # 2**3 = 8.0
+print(result) # 8.0 (Always returns float value)
+
+# Floor & Ceiling Functions
+
+# math.floor(): Returns the floor value.
+import math
+print(math.floor(4.8)) # 4
+
+# math.ceil(): Returns the ceiling value.
+import math
+print(math.ceil(4.2)) # 5
+
+# Example: 
+# Calculate the square root and power.
+import math
+number = 25
+print("Square Root =", math.sqrt(number)) 
+print("Power =", math.pow(number, 2))
+
+# Calculate Distance From Orign [Formula: ( d = √(x² + y²) )
+import math
+x = float(input("Enter a number x : "))
+y = float(input("Enter a number y : "))
+d = math.sqrt((x**2) + (y**2)) 
+print("Distance from Orign: ",d)
+
+
+
+# Trigonometric Function 
+
+# Sine Function — math.sin()
+
+import math
+angle = math.pi / 2
+result = math.sin(angle)
+print(result) # 1.0
+
+# Tangent Function — math.tan()
+
+import math
+angle = math.pi / 4
+result = math.tan(angle)
+print(result) # Output: Aproximately 1
+
+# Cosine Function — math.cos()
+
+import math
+angle = 0
+result = math.cos(0)
+print(result) # 1.0
+
+# Angles in Radians: Python's trigonometric functions use angles in radians.
+
+# Degree to Radian Conversion
+
+import math
+angle = math.radians(30) # math.radians() converts degree to radians
+print(math.sin(angle)) # Aprosimately 0.5
+
+
+# Example:
+
+#1
+import math
+angle = math.radians(60)
+print("Sine =", math.sin(angle))
+print("Cosine =", math.cos(angle))
+print("Tangent =", math.tan(angle))
+
+#2 Calculate a component of force. Formula: Vertical Component = Force × sin(θ)
+
+import math
+F = 100
+angle = math.radians(30)
+vertical = F * math.sin(angle)
+print("Vertical Component: ", vertical) # Vertical Component = 50.0
+
+
+
+# Random Number Functions
+
+# Import the module:
+
+import random # Random number functions are used to generate random values.
+
+# random.randint(): The random.randint() function generates a random integer between the specified limits.
+# Syntax: random.randint(start, end)
+
+import random
+number = random.randint(1, 20)
+print(number)
+
+# generate multiple random numbers
+
+import random
+for i in range(5):
+    x = random.randint(1,20)
+    print(x ,end=" ")
+
+# Random Number Example:
+
+# Generate random numbers and store them in a list.
+
+
+
+
+
+
+
+
 
