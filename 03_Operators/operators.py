@@ -277,14 +277,24 @@ print(number)
 import random
 for i in range(5):
     x = random.randint(1,20)
-    print(x ,end=" ")
+    print(x)
 
 # Random Number Example:
 
-# Generate random numbers and store them in a list.
+# 1. Generate random numbers and store them in a list.
 
+import random
+numbers = []
+for i in range(5):
+    number = random.randint(1,20)
+    numbers.append(number)
+print(numbers)
 
+# 2. Write a program to generate a random integer between 1 and 100.
 
+import random 
+number = random.randint(1, 100)
+print("Random Number (1 to 100) =",number)
 
 
 
