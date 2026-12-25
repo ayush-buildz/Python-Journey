@@ -39,5 +39,6 @@ It is used for:
 - Python relies on indentation, using whitespace, to define scope; such as the scope of loops, functions and classes. Other programming languages often use curly-brackets for this purpose.
 
 ## First Code
-
+```python
 print("Hello, World!") #It Prints "Hello, World!"
+```
